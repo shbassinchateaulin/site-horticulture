@@ -91,21 +91,20 @@
 <form class="season-search" role="search" onsubmit="return false"><label for="seasonSearch">Rechercher une saison</label><div class="season-search-box"><span class="season-search-icon" aria-hidden="true"></span><input id="seasonSearch" type="search" inputmode="search" autocomplete="off" placeholder="Ex. 2025–2026 ou 2024" aria-describedby="seasonResults"><button id="seasonClear" class="season-clear" type="button" aria-label="Effacer la recherche" hidden>×</button></div><p id="seasonResults" class="season-results" aria-live="polite"></p></form>
 <p id="seasonsLoading" class="seasons-loading">Chargement des souvenirs de l’association…</p>
 <div id="seasonsList" class="seasons-list" hidden></div>
-<div id="seasonsEmpty" class="seasons-empty" hidden><h3>Les premiers souvenirs se préparent</h3><p>Les rétrospectives apparaîtront ici au fur et à mesure des publications.</p></div>
+<div id="seasonsEmpty" class="seasons-empty" hidden><h3>Les premiers souvenirs se préparent</h3><p>Les souvenirs des saisons terminées sont regroupés ici à partir du 1er novembre de chaque année.</p></div>
 <p id="seasonNoResult" class="retro-no-result" hidden>Aucune saison ne correspond à votre recherche.</p>
 </section>
 <blockquote class="retro-quote">« Chaque saison laisse une trace, chaque rencontre fait grandir l’association. »</blockquote>
 </main>
 <footer><div class="footer-grid"><div class="footer-brand"><img class="footer-logo" src="../assets/images/logo.png" alt=""><h3>Société d’Horticulture<br>et d’Art Floral<br>du Bassin de Châteaulin</h3><p>Cultiver aujourd’hui les jardins de demain</p></div><div><h4>Navigation</h4><a href="../">Accueil</a><a href="../actualites/">Actualités</a><a href="../a-venir/">À venir</a><a href="../sorties/">Sorties</a><a href="../association/">L’association</a></div><div><h4>Informations</h4><a href="../adhesion/">Adhésion</a><a href="../mentions-legales/">Mentions légales</a><a href="../politique-confidentialite/">Politique de confidentialité</a></div><div><h4>Nous contacter</h4><a href="../contact/">Nous écrire</a></div><div class="social"></div></div><div class="newsletter-footer"><div><h3>Newsletter</h3><p>Recevez les actualités et les prochains rendez-vous de la Société d’Horticulture.</p></div><form id="newsletterForm" class="newsletter-form"><input id="newsletterEmail" type="email" placeholder="Votre adresse e-mail" required><button type="submit">S’inscrire</button><label class="newsletter-consent"><input id="newsletterConsent" type="checkbox" required> J’accepte de recevoir les informations de la Société d’Horticulture.</label><p id="newsletterMessage" class="newsletter-message"></p></form></div><div class="legal">© 2026 Société d’Horticulture et d’Art Floral du Bassin de Châteaulin</div></footer>
-<script src="../assets/js/site.js?v=20261029-no-transition"></script>
+<script src="../assets/js/site.js?v=20261229-season-archive"></script>
 <script src="../assets/js/content-store.js"></script>
 <script>
 (async()=>{
  const list=document.getElementById('seasonsList'),loading=document.getElementById('seasonsLoading'),empty=document.getElementById('seasonsEmpty');
  const search=document.getElementById('seasonSearch'),clear=document.getElementById('seasonClear'),results=document.getElementById('seasonResults'),noResult=document.getElementById('seasonNoResult');
  const esc=value=>String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
- const codeInfo=code=>{if(!/^[A-Z]{3}$/.test(code||''))return null;const offset=(code.charCodeAt(0)-65)*676+(code.charCodeAt(1)-65)*26+(code.charCodeAt(2)-65),start=2025+offset;return{key:code,start,label:'Saison '+start+'–'+(start+1)}};
- const dateInfo=value=>{if(!value)return null;const d=new Date(String(value).length===10?value+'T12:00:00':value);if(Number.isNaN(+d))return null;const y=d.getFullYear(),start=d.getMonth()>=8?y:y-1;return{key:'Y'+start,start,label:'Saison '+start+'–'+(start+1)}};
+ const S=window.HorticultureSeasons;
  const articleDate=a=>a.publishedAt||a.publicationDate||a.date||a.updatedAt||'';
  const dateLabel=value=>{if(!value)return'';const d=new Date(String(value).length===10?value+'T12:00:00':value);return Number.isNaN(+d)?'':new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'short',year:'numeric'}).format(d)};
  const photo=a=>window.HorticultureContent.mediaURL(a.cover||a.coverPhoto||a.thumbnail||'');
@@ -117,7 +116,7 @@
    const articles=group.articles,photos=articles.map(photo).filter(Boolean).slice(0,3);
    const row=document.createElement('article');row.className='season-row';row.dataset.search=(group.label+' '+group.start+' '+(group.start+1)).toLowerCase();
    const gallery=photos.length?'<div class="season-gallery">'+photos.map((src,i)=>'<img src="'+esc(src)+'" alt="'+(i===0?'Souvenir de la '+esc(group.label.toLowerCase()):'')+'" loading="lazy">').join('')+'</div>':'<div class="season-placeholder">Les souvenirs de cette saison</div>';
-   const links=articles.slice(0,6).map(a=>'<li><a href="../actualites/article/?id='+encodeURIComponent(a.id)+'"><span>'+esc(a.title||'Actualité de l’association')+'</span><time>'+esc(dateLabel(articleDate(a)))+'</time></a></li>').join('');
+   const links=articles.map(a=>'<li><a href="../actualites/article/?id='+encodeURIComponent(a.id)+'"><span>'+esc(a.title||'Actualité de l’association')+'</span><time>'+esc(dateLabel(articleDate(a)))+'</time></a></li>').join('');
    row.innerHTML=gallery+'<span class="season-marker" aria-hidden="true"></span><div class="season-copy"><div class="season-copy-head"><h3>'+esc(group.label)+'</h3><p class="season-count">'+plural(articles.length,'souvenir','souvenirs')+(photos.length?' · '+plural(photos.length,'image','images'):'')+'</p></div><p>Retrouvez les rencontres, les découvertes et les moments partagés par l’association au cours de cette saison.</p><details class="season-details"><summary>Découvrir la saison</summary><ul class="season-links">'+links+'</ul></details></div>';
    list.appendChild(row);return row;
   });
@@ -125,7 +124,7 @@
  };
  const filter=()=>{
   const q=search.value.trim().toLowerCase().replace(/[–—-]/g,' ');
-  const terms=q.split(/s+/).filter(Boolean);let shown=0;
+  const terms=q.split(/\s+/).filter(Boolean);let shown=0;
   rows.forEach(row=>{const hay=row.dataset.search.replace(/[–—-]/g,' '),match=terms.every(term=>hay.includes(term));row.hidden=!match;if(match)shown++});
   clear.hidden=!search.value;noResult.hidden=!rows.length||shown>0;
   results.textContent=search.value?(shown+' saison'+(shown>1?'s':'')+' trouvée'+(shown>1?'s':'')):rows.length?(rows.length+' saison'+(rows.length>1?'s':'')+' disponible'+(rows.length>1?'s':'')):'';
@@ -133,7 +132,7 @@
  search.addEventListener('input',filter);clear.addEventListener('click',()=>{search.value='';filter();search.focus()});
  try{
   const data=await window.HorticultureContent.index({fresh:true}),map=new Map();
-  (data.articles||[]).forEach(a=>{const info=codeInfo(a.seasonCode)||dateInfo(articleDate(a));if(!info)return;if(!map.has(info.key))map.set(info.key,{...info,articles:[]});map.get(info.key).articles.push(a)});
+  (data.articles||[]).filter(a=>S.isArchived(a)).forEach(a=>{const info=S.articleInfo(a);if(!info)return;if(!map.has(info.key))map.set(info.key,{...info,articles:[]});map.get(info.key).articles.push(a)});
   const groups=[...map.values()].sort((a,b)=>b.start-a.start);groups.forEach(g=>g.articles.sort((a,b)=>String(articleDate(b)).localeCompare(String(articleDate(a)))));const requested=new URLSearchParams(location.search).get('season');render(requested?groups.filter(g=>g.key===requested||g.label.includes(requested)):groups);
  }catch(error){console.error(error);loading.hidden=true;empty.hidden=false;empty.querySelector('p').textContent='Les souvenirs sont momentanément indisponibles. Merci de réessayer plus tard.'}
 })();
