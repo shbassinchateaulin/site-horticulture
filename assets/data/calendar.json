@@ -1,15 +1,42 @@
 [
   {
-    "date": "2026-12-16",
-    "time": "13:30",
-    "title": "Cours d’art floral",
-    "location": "Mairie",
+    "date": "2027-05-21",
+    "time": "18:00",
+    "title": "Société d’horticulture – Les géraniums, annuels ou vivaces",
+    "location": "Lycée horticole, Châteaulin",
+    "description": "Variétés, utilisations, entretien et multiplication. Intervenant : Gwénolé SCORDIA, pépinières de Quiguen à Briec.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-02-20",
+    "time": "13:00",
+    "title": "Société d’horticulture – Démonstration de greffages",
+    "location": "Le Guilly, Bergerie du Ménez-Hom, Dinéault",
+    "description": "Démonstration de greffages (en fente, en couronne, à l’anglaise…) d’arbres fruitiers. Intervenants : Jean-François SÉVÈRE, Serge CARON et Thierry COLVILLE. Départ possible de Châteaulin à 13h30, place de la Poste, pour covoiturage.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2026-06-20",
+    "time": "12:00",
+    "title": "Sortie botanique – plantes ripicoles",
+    "location": "Châteaulin / Dinéault",
     "description": "",
     "past": true,
     "source": "google"
   },
   {
-    "date": "2027-10-13",
+    "date": "2026-11-21",
+    "time": "13:00",
+    "title": "Bourse aux plantes",
+    "location": "Salle des fêtes – Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-09-15",
     "time": "12:30",
     "title": "Art floral – Cours avec Louise DELAINE",
     "location": "Mairie de Châteaulin",
@@ -18,37 +45,10 @@
     "source": "google"
   },
   {
-    "date": "2026-09-11",
-    "time": "18:00",
-    "title": "Lutter contre les adventices",
-    "location": "Lycée horticole de Châteaulin",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2026-09-20",
-    "time": "07:00",
-    "title": "Fleurissement église – Journées du patrimoine",
-    "location": "Église Notre-Dame – Châteaulin",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-09-18",
-    "time": "11:00",
-    "title": "Sortie Nord Finistère – Ferme aux insectes et jardin du Vaëré",
-    "location": "Départ et retour : lycée horticole, Châteaulin ; Guipavas et Plougonvelin",
-    "description": "Départ de Châteaulin à 13h, retour prévu vers 19h15. De 14h à 15h45 : visite guidée de la Ferme aux insectes Savéol à Kervao (Guipavas). De 16h15 à 18h15 : visite guidée du jardin du Vaëré à Kerouman (Plougonvelin).",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2026-11-21",
-    "time": "13:00",
-    "title": "Bourse aux plantes",
-    "location": "Salle des fêtes – Châteaulin",
+    "date": "2026-04-18",
+    "time": "05:45",
+    "title": "Excursion Côtes-d’Armor",
+    "location": "Départ Lycée horticole",
     "description": "",
     "past": true,
     "source": "google"
@@ -63,47 +63,29 @@
     "source": "google"
   },
   {
-    "date": "2026-02-21",
-    "time": "13:00",
-    "title": "Tailles arbustes & fruitiers",
-    "location": "Landudal – Jardin Hascoet",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-05-12",
-    "time": "12:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "date": "2027-06-11",
+    "time": "18:00",
+    "title": "Société d’horticulture – Les roses",
+    "location": "Lycée horticole, Châteaulin",
+    "description": "Origines, producteurs, anciennes et nouvelles variétés, utilisations… Intervenante : Anne DIETRICH.",
     "past": false,
     "source": "google"
   },
   {
-    "date": "2026-05-06",
-    "time": "12:30",
-    "title": "Cours d’art floral",
-    "location": "Mairie",
-    "description": "",
-    "past": true,
+    "date": "2027-11-13",
+    "time": "13:00",
+    "title": "Société d’horticulture – Bourse aux plantes",
+    "location": "Salle communale, mairie de Saint-Coulitz",
+    "description": "À partir de 14h. Échanges gratuits de végétaux : vivaces, bulbes, rhizomes, boutures, graines… Éviter les plantes trop envahissantes.",
+    "past": false,
     "source": "google"
   },
   {
-    "date": "2026-03-11",
+    "date": "2027-01-13",
     "time": "13:30",
-    "title": "Cours d’art floral",
-    "location": "Foyer",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-01-23",
-    "time": "14:00",
-    "title": "Société d’horticulture – Les carrés potagers",
-    "location": "Lycée horticole, Châteaulin",
-    "description": "Présentation sur l’intérêt, la création et le fonctionnement des carrés potagers. Intervenante : Isabelle MCMÉNEMY.",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
     "past": false,
     "source": "google"
   },
@@ -126,57 +108,12 @@
     "source": "google"
   },
   {
-    "date": "2026-04-18",
-    "time": "05:45",
-    "title": "Excursion Côtes-d’Armor",
-    "location": "Départ Lycée horticole",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2025-10-11",
-    "time": "08:00",
-    "title": "Assemblée générale",
-    "location": "Salle des fêtes – Châteaulin",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-06-11",
-    "time": "18:00",
-    "title": "Société d’horticulture – Les roses",
-    "location": "Lycée horticole, Châteaulin",
-    "description": "Origines, producteurs, anciennes et nouvelles variétés, utilisations… Intervenante : Anne DIETRICH.",
+    "date": "2027-03-17",
+    "time": "13:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
     "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-10-17",
-    "time": "08:00",
-    "title": "Société d’horticulture – Assemblée générale",
-    "location": "Salle des fêtes de la mairie, Châteaulin",
-    "description": "Bilans de la saison, préparation d’un nouveau programme et tombola de plantes vivaces.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2026-06-20",
-    "time": "12:00",
-    "title": "Sortie botanique – plantes ripicoles",
-    "location": "Châteaulin / Dinéault",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2026-01-24",
-    "time": "14:00",
-    "title": "Conservation des fruits et légumes",
-    "location": "Lycée horticole de Châteaulin",
-    "description": "",
-    "past": true,
     "source": "google"
   },
   {
@@ -189,10 +126,73 @@
     "source": "google"
   },
   {
-    "date": "2026-12-05",
-    "time": "14:00",
-    "title": "Cultiver des légumes sains",
-    "location": "Lycée horticole de Châteaulin",
+    "date": "2027-11-17",
+    "time": "13:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "12:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Foyer communal, rue de l’Église, Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-09-24",
+    "time": "18:00",
+    "title": "Société d’horticulture – Plantes couvre-sol et plantes de talus secs",
+    "location": "Lycée horticole, Châteaulin",
+    "description": "Recensement, associations et utilisations… Intervenant : Patrick LE DONGE.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-02-17",
+    "time": "13:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "12:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2026-06-17",
+    "time": "12:30",
+    "title": "Cours d’art floral",
+    "location": "Mairie",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-06-26",
+    "time": "06:15",
+    "title": "Sortie – Jardin exotique de Roscoff et île de Batz",
+    "location": "Départ et retour : lycée horticole, Châteaulin ; Roscoff et île de Batz",
+    "description": "Départ de Châteaulin à 8h15, retour prévu vers 20h15. Visite libre du jardin botanique de Roscoff de 10h à 11h30. Embarquement pour l’île de Batz à 12h (traversée de 15 min). Pique-nique à apporter ou restauration libre. Découverte libre de l’île l’après-midi. Réembarquement à 18h30.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2026-02-21",
+    "time": "13:00",
+    "title": "Tailles arbustes & fruitiers",
+    "location": "Landudal – Jardin Hascoet",
     "description": "",
     "past": true,
     "source": "google"
@@ -207,51 +207,6 @@
     "source": "google"
   },
   {
-    "date": "2027-01-13",
-    "time": "13:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-03-17",
-    "time": "13:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-05-21",
-    "time": "18:00",
-    "title": "Société d’horticulture – Les géraniums, annuels ou vivaces",
-    "location": "Lycée horticole, Châteaulin",
-    "description": "Variétés, utilisations, entretien et multiplication. Intervenant : Gwénolé SCORDIA, pépinières de Quiguen à Briec.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-09-24",
-    "time": "18:00",
-    "title": "Société d’horticulture – Plantes couvre-sol et plantes de talus secs",
-    "location": "Lycée horticole, Châteaulin",
-    "description": "Recensement, associations et utilisations… Intervenant : Patrick LE DONGE.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-04-14",
-    "time": "12:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Foyer communal, rue de l’Église, Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
-    "source": "google"
-  },
-  {
     "date": "2027-12-15",
     "time": "13:30",
     "title": "Art floral – Cours avec Louise DELAINE",
@@ -261,34 +216,25 @@
     "source": "google"
   },
   {
-    "date": "2027-11-13",
-    "time": "13:00",
-    "title": "Société d’horticulture – Bourse aux plantes",
-    "location": "Salle communale, mairie de Saint-Coulitz",
-    "description": "À partir de 14h. Échanges gratuits de végétaux : vivaces, bulbes, rhizomes, boutures, graines… Éviter les plantes trop envahissantes.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-04-09",
-    "time": "18:00",
-    "title": "Société d’horticulture – Les nouvelles tendances au jardin",
-    "location": "Lycée horticole, Châteaulin",
-    "description": "Aménagements, matériaux et végétaux. Intervenant : Alexandre MANGENOT.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-11-17",
+    "date": "2026-02-18",
     "time": "13:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
+    "title": "Cours d’art floral",
+    "location": "Mairie",
+    "description": "",
+    "past": true,
     "source": "google"
   },
   {
-    "date": "2027-09-15",
+    "date": "2026-12-05",
+    "time": "14:00",
+    "title": "Cultiver des légumes sains",
+    "location": "Lycée horticole de Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-05-12",
     "time": "12:30",
     "title": "Art floral – Cours avec Louise DELAINE",
     "location": "Mairie de Châteaulin",
@@ -297,7 +243,124 @@
     "source": "google"
   },
   {
+    "date": "2027-10-13",
+    "time": "12:30",
+    "title": "Art floral – Cours avec Louise DELAINE",
+    "location": "Mairie de Châteaulin",
+    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2026-12-16",
+    "time": "13:30",
+    "title": "Cours d’art floral",
+    "location": "Mairie",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-01-24",
+    "time": "14:00",
+    "title": "Conservation des fruits et légumes",
+    "location": "Lycée horticole de Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-09-18",
+    "time": "11:00",
+    "title": "Sortie Nord Finistère – Ferme aux insectes et jardin du Vaëré",
+    "location": "Départ et retour : lycée horticole, Châteaulin ; Guipavas et Plougonvelin",
+    "description": "Départ de Châteaulin à 13h, retour prévu vers 19h15. De 14h à 15h45 : visite guidée de la Ferme aux insectes Savéol à Kervao (Guipavas). De 16h15 à 18h15 : visite guidée du jardin du Vaëré à Kerouman (Plougonvelin).",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2026-10-11",
+    "time": "08:00",
+    "title": "Assemblée générale 2026",
+    "location": "Mairie, 15 Quai Jean Moulin, 29150 Châteaulin, France",
+    "description": "Assemblée générale 2026 à la salle des fêtes de la mairie de châteaulin",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-01-23",
+    "time": "14:00",
+    "title": "Société d’horticulture – Les carrés potagers",
+    "location": "Lycée horticole, Châteaulin",
+    "description": "Présentation sur l’intérêt, la création et le fonctionnement des carrés potagers. Intervenante : Isabelle MCMÉNEMY.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2025-10-11",
+    "time": "08:00",
+    "title": "Assemblée générale",
+    "location": "Salle des fêtes – Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-03-11",
+    "time": "13:30",
+    "title": "Cours d’art floral",
+    "location": "Foyer",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-01-21",
+    "time": "13:30",
+    "title": "Cours d’art floral",
+    "location": "Mairie",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-09-19",
+    "time": "07:00",
+    "title": "Fleurissement église – Journées du patrimoine",
+    "location": "Église Notre-Dame – Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
     "date": "2026-04-01",
+    "time": "12:30",
+    "title": "Cours d’art floral",
+    "location": "Mairie",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-09-23",
+    "time": "12:30",
+    "title": "Cours d’art floral",
+    "location": "Foyer",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-09-11",
+    "time": "18:00",
+    "title": "Lutter contre les adventices",
+    "location": "Lycée horticole de Châteaulin",
+    "description": "",
+    "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2026-05-06",
     "time": "12:30",
     "title": "Cours d’art floral",
     "location": "Mairie",
@@ -315,78 +378,6 @@
     "source": "google"
   },
   {
-    "date": "2026-02-18",
-    "time": "13:30",
-    "title": "Cours d’art floral",
-    "location": "Mairie",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2026-10-11",
-    "time": "08:00",
-    "title": "Assemblée générale 2026",
-    "location": "Mairie, 15 Quai Jean Moulin, 29150 Châteaulin, France",
-    "description": "Assemblée générale 2026 à la salle des fêtes de la mairie de châteaulin",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-02-20",
-    "time": "13:00",
-    "title": "Société d’horticulture – Démonstration de greffages",
-    "location": "Le Guilly, Bergerie du Ménez-Hom, Dinéault",
-    "description": "Démonstration de greffages (en fente, en couronne, à l’anglaise…) d’arbres fruitiers. Intervenants : Jean-François SÉVÈRE, Serge CARON et Thierry COLVILLE. Départ possible de Châteaulin à 13h30, place de la Poste, pour covoiturage.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2026-06-17",
-    "time": "12:30",
-    "title": "Cours d’art floral",
-    "location": "Mairie",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2027-06-16",
-    "time": "12:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-06-26",
-    "time": "06:15",
-    "title": "Sortie – Jardin exotique de Roscoff et île de Batz",
-    "location": "Départ et retour : lycée horticole, Châteaulin ; Roscoff et île de Batz",
-    "description": "Départ de Châteaulin à 8h15, retour prévu vers 20h15. Visite libre du jardin botanique de Roscoff de 10h à 11h30. Embarquement pour l’île de Batz à 12h (traversée de 15 min). Pique-nique à apporter ou restauration libre. Découverte libre de l’île l’après-midi. Réembarquement à 18h30.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2027-02-17",
-    "time": "13:30",
-    "title": "Art floral – Cours avec Louise DELAINE",
-    "location": "Mairie de Châteaulin",
-    "description": "Cours d’art floral dirigé par Mme Louise DELAINE. Durée indiquée dans le programme : 14h30–16h30. Inscription préalable obligatoire deux semaines avant auprès de Mme Marie-Françoise FEILLANT (06 86 63 01 03). Des changements de salle peuvent survenir.",
-    "past": false,
-    "source": "google"
-  },
-  {
-    "date": "2026-09-19",
-    "time": "07:00",
-    "title": "Fleurissement église – Journées du patrimoine",
-    "location": "Église Notre-Dame – Châteaulin",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
     "date": "2027-05-28",
     "time": "05:30",
     "title": "Sortie « Parenthèse angevine » – Angers",
@@ -396,19 +387,10 @@
     "source": "google"
   },
   {
-    "date": "2026-01-21",
-    "time": "13:30",
-    "title": "Cours d’art floral",
-    "location": "Mairie",
-    "description": "",
-    "past": true,
-    "source": "google"
-  },
-  {
-    "date": "2026-09-23",
-    "time": "12:30",
-    "title": "Cours d’art floral",
-    "location": "Foyer",
+    "date": "2026-09-20",
+    "time": "07:00",
+    "title": "Fleurissement église – Journées du patrimoine",
+    "location": "Église Notre-Dame – Châteaulin",
     "description": "",
     "past": true,
     "source": "google"
@@ -420,6 +402,24 @@
     "location": "Chilleurs-aux-Bois / Orléans",
     "description": "",
     "past": true,
+    "source": "google"
+  },
+  {
+    "date": "2027-04-09",
+    "time": "18:00",
+    "title": "Société d’horticulture – Les nouvelles tendances au jardin",
+    "location": "Lycée horticole, Châteaulin",
+    "description": "Aménagements, matériaux et végétaux. Intervenant : Alexandre MANGENOT.",
+    "past": false,
+    "source": "google"
+  },
+  {
+    "date": "2027-10-17",
+    "time": "08:00",
+    "title": "Société d’horticulture – Assemblée générale",
+    "location": "Salle des fêtes de la mairie, Châteaulin",
+    "description": "Bilans de la saison, préparation d’un nouveau programme et tombola de plantes vivaces.",
+    "past": false,
     "source": "google"
   }
 ]
